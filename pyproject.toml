@@ -1,6 +1,6 @@
 [project]
 name = "raja-mcp"
-version = "0.1.2"
+version = "0.1.3"
 description = "Unofficial read-only MCP server for Raja (raja.ir), the Iranian train ticket seller: stations, train search with prices and free seats, timetables, news."
 readme = "README.md"
 license = "PolyForm-Noncommercial-1.0.0"
@@ -23,7 +23,7 @@ dependencies = [
     "mcp>=2.2,<3",
     "httpx>=0.27",
     "httpx-curl-cffi>=0.1.5",
-    "curl-cffi>=0.16.3",
+    "curl-cffi>=0.16.3,<0.17.1",
     "cryptography>=42",
 ]
 
